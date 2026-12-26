@@ -35,3 +35,13 @@ Visit http://127.0.0.1:8000/ in the browser. Press Ctrl+C in the terminal to sto
 ## License
 
 See [LICENSE](LICENSE) for the existing MIT license.
+
+## Contributing
+
+Open `index.html` and `comp-sheet.html` separately. Enter the same fictional sale twice, change one adjustment rate and compare the resulting amounts. Report the input numbers and the expected difference. Omit addresses and client records. The shell check only verifies that both files are present.
+
+From the repository root, run the following check in a POSIX shell.
+
+```sh
+test -s index.html && test -s comp-sheet.html
+```
