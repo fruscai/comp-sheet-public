@@ -29,7 +29,7 @@ Visit http://127.0.0.1:8000/ in the browser. Press Ctrl+C in the terminal to sto
 ## Repository layout and limitations
 
 - `index.html` and `comp-sheet.html` are identical standalone HTML/CSS/JavaScript files at the inspected revision.
-- No automated test suite or packaged release is included. The commands and controls above were verified against the source; an interactive browser run has not yet been independently verified for this revision.
+- No automated test suite or packaged release is included. The local Python server returned HTTP 200 for both HTML entry points from a fresh checkout; the embedded JavaScript passed `node --check`. Interactive calculations, CSV import and browser storage have not been independently verified.
 - Report reproducible issues with sanitized example inputs rather than real addresses or client records.
 
 ## License
