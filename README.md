@@ -1,5 +1,7 @@
 # Comp Sheet
 
+[Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [Source history](https://github.com/fruscai/comp-sheet-public/commits/main/)
+
 A standalone browser tool for organizing a subject property, comparable sales, and adjustable comparison rates. It is a local worksheet, not an appraisal or an automated valuation service.
 
 ## Getting started
@@ -36,12 +38,16 @@ Visit http://127.0.0.1:8000/ in the browser. Press Ctrl+C in the terminal to sto
 
 See [LICENSE](LICENSE) for the existing MIT license.
 
-## Contributing
+## Checking a worksheet change
 
-Open `index.html` and `comp-sheet.html` separately. Enter the same fictional sale twice, change one adjustment rate and compare the resulting amounts. Report the input numbers and the expected difference. Omit addresses and client records. The shell check only verifies that both files are present.
+[index.html](index.html) and [comp-sheet.html](comp-sheet.html) each contain the page, styles and calculation code. The save and restore functions use browser storage. Printing uses the browser print dialog.
 
-From the repository root, run the following check in a POSIX shell.
+Serve the folder as described below. Open both filenames at the same host and port. Enter a fictional comparable, change one rate and compare the resulting adjustments. Run `cmp index.html comp-sheet.html` to catch a change made in only one copy. Matching files produce no output.
 
-```sh
-test -s index.html && test -s comp-sheet.html
-```
+**Troubleshooting.** If a saved sheet appears missing, check the browser profile, hostname and port used when saving. Switching between a local file and an HTTP address changes the storage context. Keep a separate record before clearing browser data.
+
+## Source status
+
+**December 26, 2026.** Both entry files matched byte for byte and rendered in headless Chrome. These checks do not establish the accuracy of an adjustment rate.
+
+No GitHub release was published as of this check. Use the source history above to identify the revision you tested.
